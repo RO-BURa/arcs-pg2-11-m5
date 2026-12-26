@@ -1,0 +1,18 @@
+seed 1, K directions: 1 3 4 7 8 10
+  impl A: solutions=1 planted arc recovered=True
+  impl B: solutions=1 planted arc recovered=True
+seed 2, K directions: 1 3 4 7 8 10
+  impl A: solutions=1 planted arc recovered=True
+  impl B: solutions=1 planted arc recovered=True
+seed 3, K directions: 1 3 4 7 8 10
+  impl A: solutions=1 planted arc recovered=True
+  impl B: solutions=1 planted arc recovered=True
+seed 1, full domains for directions 1,3,4,7,8,10
+  impl A: solutions=1 planted arc recovered=True
+  impl B: solutions=1 planted arc recovered=True
+seed 1, full domains for directions 0,2,5
+  impl A: solutions=1 planted arc recovered=True
+  impl B: solutions=1 planted arc recovered=True
+seed 1, full domains for directions 6,9,11
+  impl A: solutions=1 planted arc recovered=True
+  impl B: solutions=1 planted arc recovered=True
