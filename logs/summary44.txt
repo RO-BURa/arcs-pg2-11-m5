@@ -1,0 +1,6 @@
+(44,5) search, implementation D, flag mode: jobs 120 solutions 0
+ subcase 0 1 2 3 4 refuted configurations 24508837
+ subcase 0 1 3 5 2 refuted configurations 24488072
+ subcase 0 2 3 5 1 refuted configurations 24495033
+ subcase 1 2 3 5 0 refuted configurations 24494566
+ total 97986508

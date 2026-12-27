@@ -1,0 +1,5 @@
+Positive control for the 7-open-direction path of D (control/make_ctrl5.py): a random greedy (39,5)-arc,
+5 directions of S with 200 decoy vectors each, the 7 other directions with their full set of vectors (13,429,405).
+seed 1: K directions 0 1 4 5 11 -> planted arc found, solutions 1 (80 s)
+seed 2: K directions 2 3 5 8 10 -> planted arc found, solutions 4 (the other 3 are further (39,5)-arcs sharing the S-patterns)
+seed 3: K directions 0 1 2 4 10 -> planted arc found, solutions 1

@@ -1,0 +1,17 @@
+# B and D on the same sampled subtrees of the (44,5) search (depth-2 parts of NPART=1632)
+== logsX/B44_sample.txt
+B K-dirs: 0 1 2 3 4 part 0/1632 nodes: 1 30 5 1360 33640 75663 17191650 338385782 430992218 13773133 1776 0 0 solutions: 0
+B K-dirs: 0 1 2 3 4 part 544/1632 nodes: 1 30 5 1360 33640 75470 17167485 341451133 450400529 15543754 2377 0 0 solutions: 0
+B K-dirs: 0 1 2 3 4 part 1088/1632 nodes: 1 30 5 1360 33660 75531 17184888 342336800 454845945 15902804 2359 0 0 solutions: 0
+== logsX/D44_sample.txt
+D K-dirs: 0 1 2 3 4 part 0/1632 nodes: 1 30 5 1360 33640 75663 0 0 0 0 0 0 0 csp: 0 0 0 0 0 0 0 75663 0 0 0 0 0 solutions: 0
+D K-dirs: 0 1 2 3 4 part 544/1632 nodes: 1 30 5 1360 33640 75470 0 0 0 0 0 0 0 csp: 0 0 0 0 0 0 0 75470 0 0 0 0 0 solutions: 0
+D K-dirs: 0 1 2 3 4 part 1088/1632 nodes: 1 30 5 1360 33660 75531 0 0 0 0 0 0 0 csp: 0 0 0 0 0 0 0 75531 0 0 0 0 0 solutions: 0
+== logsX/B44_sample_c1.txt
+B K-dirs: 0 1 2 3 5 part 100/1632 nodes: 1 30 5 1360 33616 75455 17180818 350188873 527386634 25767749 7352 0 0 solutions: 0
+B K-dirs: 0 1 2 3 5 part 800/1632 nodes: 1 30 5 1360 33628 75606 17220399 353020640 547858054 28841010 9089 0 0 solutions: 0
+B K-dirs: 0 1 2 3 5 part 1500/1632 nodes: 1 30 5 1360 33624 75663 17235294 353301444 545957000 28057789 8474 0 0 solutions: 0
+== logsX/D44_sample_c1.txt
+D K-dirs: 0 1 2 3 5 part 100/1632 nodes: 1 30 5 1360 33616 75455 0 0 0 0 0 0 0 csp: 0 0 0 0 0 0 0 75455 0 0 0 0 0 solutions: 0
+D K-dirs: 0 1 2 3 5 part 800/1632 nodes: 1 30 5 1360 33628 75606 0 0 0 0 0 0 0 csp: 0 0 0 0 0 0 0 75606 0 0 0 0 0 solutions: 0
+D K-dirs: 0 1 2 3 5 part 1500/1632 nodes: 1 30 5 1360 33624 75663 0 0 0 0 0 0 0 csp: 0 0 0 0 0 0 0 75663 0 0 0 0 0 solutions: 0
